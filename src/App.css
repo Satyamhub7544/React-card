@@ -1,0 +1,17 @@
+.main{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.mainBox {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 2rem;
+    
+    
+}
